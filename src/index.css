@@ -109,8 +109,8 @@ a:hover { color: inherit; }
 .pg-work .seg { transition: background .2s, color .2s; }
 .pg-work .seg.on { background: var(--ink); color: var(--bg); }
 .pg-work .row { transition: background .25s, color .25s; }
-.pg-work .row.on { background: var(--ink); color: var(--bg); }
-.pg-work .row.on .row-muted { color: var(--on-dark-muted); }
+.pg-work .row.on { background: var(--tile); color: var(--ink); box-shadow: inset 3px 0 0 var(--accent); }
+.pg-work .row.on .row-arrow { color: var(--accent); }
 .pg-work .row .row-arrow { transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .3s; opacity: .35; }
 .pg-work .row.on .row-arrow { transform: translateX(6px) rotate(-45deg); opacity: 1; }
 .pg-work .work-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 24px; align-items: start; }

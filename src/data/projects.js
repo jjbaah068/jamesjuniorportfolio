@@ -14,6 +14,18 @@ import lrHome from '../assets/images/ledgerockhome.webp'
 import lrLiving from '../assets/images/ledgerock2.webp'
 import lrContact from '../assets/images/ledgerock3.webp'
 import lrMobile from '../assets/images/ledgerockmobile.webp'
+import pgHome from '../assets/images/philgoodhome.webp'
+import pgMobile from '../assets/images/philgoodmobile.webp'
+import pgGallery from '../assets/images/philgoodgallery.webp'
+import pgContact from '../assets/images/philgoodcontact.webp'
+import akHome from '../assets/images/aklasshome.webp'
+import akMobile from '../assets/images/aklassmobile.webp'
+import akApartment from '../assets/images/aklassapartment.webp'
+import akBooking from '../assets/images/aklassbooking.webp'
+import nkCover from '../assets/images/nexkudicover.webp'
+import nkDashboard from '../assets/images/nexkudidashboard.webp'
+import nkTransactions from '../assets/images/nexkuditransactions.webp'
+import nkReports from '../assets/images/nexkudireports.webp'
 
 export const projects = [
   {
@@ -30,50 +42,61 @@ export const projects = [
     story: [
       { label: 'Challenge', title: 'Talented student-athletes were hard for recruiters to find.', body: 'Student-athletes in Ghana needed a way to show their talent and get in front of schools, scouts and programmes — and recruiters needed a simple way to discover them.' },
       { label: 'Approach', title: 'Clear profiles and easy discovery.', body: 'I built the frontend in React and Tailwind around reusable components — athlete profiles, search and filters — so the platform stays fast and easy to use on any device.' },
-      { label: 'Outcome', title: '[Headline result — e.g. what athletes and recruiters can now do.]', body: '[Add measurable results or client feedback once you have them: launch date, sign-ups, quotes.]' },
     ],
   },
   {
     slug: 'philgood-homes', name: 'PhilGood Homes', client: 'East Legon Hills, Accra', cat: 'booking', type: 'Booking', mono: 'Pg', tint: '#5B3FA0',
     desc: 'Short-stay apartment booking site with availability and enquiries.', stack: ['React', 'Tailwind'],
     tagline: 'Short-stay apartments in East Legon Hills, ready to book.',
-    role: 'Frontend development', year: '[Year]',
-    shots: ['Home', 'Apartments', 'Availability', 'Mobile view'],
+    role: 'Frontend development', year: '2026',
+    shots: [
+      { label: 'Home', img: pgHome },
+      { label: 'Apartments', img: pgGallery },
+      { label: 'Availability', img: pgContact },
+      { label: 'Mobile view', img: pgMobile, mobile: true },
+    ],
     story: [
       { label: 'Challenge', title: 'Guests needed a simple way to check availability and get in touch.', body: 'PhilGood Homes wanted its own website where guests could browse the apartments, see when they are free and send an enquiry directly.' },
       { label: 'Approach', title: 'A clean, mobile-first booking experience.', body: 'I built the site in React and Tailwind with clear apartment listings, an availability view and a straightforward enquiry flow.' },
-      { label: 'Outcome', title: '[Headline result — e.g. more direct bookings.]', body: '[Add measurable results or client feedback once you have them: launch date, enquiries, quotes.]' },
     ],
   },
   {
-    slug: 'lm-auto-deals', name: 'LM Auto Deals', client: 'Car import dealership', cat: 'web', type: 'Website', mono: 'Lm', tint: '#222225',
-    desc: 'Full frontend for a Ghana-based car import dealership — inventory, listings and enquiries.', stack: ['React', 'Vite', 'Tailwind'],
-    tagline: 'Imported cars, listed clearly and easy to enquire about.',
-    role: 'Frontend development', year: '[Year]',
-    shots: ['Home', 'Inventory', 'Car listing', 'Mobile view'],
+    slug: 'nexkudi', name: 'NexKudi', client: 'Small-business money tracker', cat: 'product', type: 'Mobile app', mono: 'Nk', tint: '#0E6E78',
+    desc: 'A mobile app for small businesses in Ghana to record sales and expenses, track cash, MoMo and bank balances, and see daily reports.', stack: ['[Framework]', '[Backend]'],
+    tagline: 'Sales, expenses and balances across cash, MoMo and bank, in one simple app.',
+    role: '[Your role]', year: '2026',
+    shots: [
+      { label: 'Overview', img: nkCover },
+      { label: 'Dashboard', img: nkDashboard, mobile: true },
+      { label: 'Transactions', img: nkTransactions, mobile: true },
+      { label: 'Reports', img: nkReports, mobile: true },
+    ],
     story: [
-      { label: 'Challenge', title: 'Buyers needed to see the stock and ask about it quickly.', body: 'LM Auto Deals, a Ghana-based car import dealership, needed a website that shows its inventory and makes it easy for buyers to enquire.' },
-      { label: 'Approach', title: 'Inventory-first design.', body: 'I built the full frontend in React, Vite and Tailwind — inventory pages, detailed car listings and enquiry forms.' },
-      { label: 'Outcome', title: '[Headline result — e.g. more enquiries from the website.]', body: '[Add measurable results or client feedback once you have them: launch date, enquiries, quotes.]' },
+      { label: 'Challenge', title: 'Small business owners lose track of where their money goes.', body: 'Shop owners in Ghana take payments in cash, MoMo and bank transfers, often with staff selling on their behalf and patchy internet. Sales, expenses and balances end up spread across notebooks and phone messages, so it is hard to know what came in, what went out and what is left at the end of the day.' },
+      { label: 'Approach', title: 'Record a sale in seconds, see the whole day at a glance.', body: 'I designed the full app flow — onboarding, recording sales, expenses, other income and transfers, transaction history, reports, staff and settings. Every entry is tagged to the account it moved through, so cash, MoMo and bank balances stay accurate. Entries save offline and sync once without duplicates, owners invite staff with set permissions, and daily reports can be shared as a PDF or a WhatsApp summary.' },
     ],
   },
   {
     slug: 'aklass-luxury-stay', name: 'Aklass Luxury Stay', client: 'Wolverhampton, UK', cat: 'booking', type: 'Booking', mono: 'Ak', tint: '#8A5A22',
     desc: 'Direct-booking website for an entire-home luxury stay in the UK.', stack: ['React', 'Booking flow'],
     tagline: 'A direct-booking home for an entire-home luxury stay in Wolverhampton.',
-    role: 'Frontend development', year: '[Year]',
-    shots: ['Home', 'The property', 'Booking flow', 'Mobile view'],
+    role: 'Frontend development', year: '2026',
+    shots: [
+      { label: 'Home', img: akHome },
+      { label: 'The property', img: akApartment },
+      { label: 'Booking flow', img: akBooking },
+      { label: 'Mobile view', img: akMobile, mobile: true },
+    ],
     story: [
       { label: 'Challenge', title: 'Bookings depended on third-party platforms.', body: 'Aklass Luxury Stay wanted its own website so guests could book the property directly.' },
       { label: 'Approach', title: 'Show the property, then make booking easy.', body: 'I built the site in React with a gallery-led property page and a simple direct-booking flow.' },
-      { label: 'Outcome', title: '[Headline result — e.g. more direct bookings.]', body: '[Add measurable results or client feedback once you have them: launch date, bookings, quotes.]' },
     ],
   },
   {
     slug: 'ledge-rock', name: 'Ledge Rock', client: 'Lakeside development, Missouri', cat: 'web', type: 'Brand + web', mono: 'Lr', tint: '#3F5A3A',
     desc: 'Website and brand for a lakeside land development near Table Rock Lake.', stack: ['React', 'Branding'],
     tagline: 'Brand and website for a lakeside land development near Table Rock Lake.',
-    role: 'Brand & frontend development', year: '[Year]',
+    role: 'Brand & frontend development', year: '2026',
     shots: [
       { label: 'Home', img: lrHome },
       { label: 'Table Rock Living', img: lrLiving },
@@ -83,14 +106,13 @@ export const projects = [
     story: [
       { label: 'Challenge', title: 'A new development needed an identity and a home online.', body: 'Ledge Rock, a lakeside land development in Missouri, needed a brand and a website to introduce the project to buyers.' },
       { label: 'Approach', title: 'Brand and site designed together.', body: 'I created the brand and built the website in React, so the look and feel stay consistent from logo to landing page.' },
-      { label: 'Outcome', title: '[Headline result — e.g. what the client can now do.]', body: '[Add measurable results or client feedback once you have them: launch date, enquiries, quotes.]' },
     ],
   },
   {
     slug: 'nexux', name: 'Nexux', client: 'Marketing technology agency', cat: 'web', type: 'Agency site', mono: 'Nx', tint: '#111111',
     desc: 'The website for Nexux, a marketing technology agency.', stack: ['React', 'Vite', 'Tailwind'],
     tagline: 'A fast, focused website for Nexux, a marketing technology agency.',
-    role: 'Frontend development', year: '[Year]',
+    role: 'Frontend development', year: '2026',
     shots: [
       { label: 'Home', img: nexuxhome },
       { label: 'Services', img: nexuxservices },
@@ -100,7 +122,6 @@ export const projects = [
     story: [
       { label: 'Challenge', title: 'A new agency needed to show what it does.', body: 'Nexux needed a website that explains its services clearly and gives potential clients a reason to get in touch.' },
       { label: 'Approach', title: 'Fast, focused and easy to update.', body: 'I built the site in React, Vite and Tailwind with reusable sections so new services and work can be added quickly.' },
-      { label: 'Outcome', title: '[Headline result — e.g. what the agency can now do.]', body: '[Add measurable results or client feedback once you have them: launch date, leads, quotes.]' },
     ],
   },
 ]

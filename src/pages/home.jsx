@@ -1,9 +1,9 @@
 import { Link } from 'react-router'
 import Header from '../components/header'
 import useAccraClock from '../hooks/useAccraClock'
-import { featured, projects, projectHref } from '../data/projects'
+import { featured, projects, projectHref, coverOf } from '../data/projects'
 import { SOCIALS, whatsappHref } from '../data/site'
-import portrait from '../assets/images/portrait.webp'
+import portrait from '../assets/images/image3.webp'
 
 const builds = ['SaaS platforms.', 'Admin dashboards.', 'Booking sites.', 'Brand websites.', 'Design systems.']
 // Spaces become non-breaking so they don't collapse inside the inline-block letters
@@ -92,9 +92,13 @@ export default function Home() {
           {featured.map((p) => (
             <Link key={p.name} to={projectHref(p)} className="tile card" style={{ display: 'flex', flexDirection: 'column', borderRadius: 28, background: 'var(--tile)', overflow: 'hidden', color: 'inherit' }}>
               <div style={{ position: 'relative', aspectRatio: '5 / 4', overflow: 'hidden' }}>
-                <div className="thumb" style={{ position: 'absolute', inset: 0, background: p.tint, color: '#fff', display: 'flex', alignItems: 'flex-end', padding: 24 }}>
-                  <span style={{ fontSize: 120, fontWeight: 800, letterSpacing: '-0.07em', lineHeight: 0.8 }}>{p.mono}</span>
-                </div>
+                {coverOf(p).desktop ? (
+                  <img className="thumb" src={coverOf(p).desktop} alt={`${p.name} website`} loading="lazy" decoding="async" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'left top', background: p.tint }} />
+                ) : (
+                  <div className="thumb" style={{ position: 'absolute', inset: 0, background: p.tint, color: '#fff', display: 'flex', alignItems: 'flex-end', padding: 24 }}>
+                    <span style={{ fontSize: 120, fontWeight: 800, letterSpacing: '-0.07em', lineHeight: 0.8 }}>{p.mono}</span>
+                  </div>
+                )}
                 <span className="mono" style={{ position: 'absolute', left: 16, top: 16, padding: '5px 10px', borderRadius: 999, background: 'rgba(255,255,255,.9)', color: '#111', fontSize: 11, textTransform: 'uppercase', letterSpacing: '.06em' }}>{p.type}</span>
               </div>
               <div style={{ padding: '20px 22px 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12 }}>
