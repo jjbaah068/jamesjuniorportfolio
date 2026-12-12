@@ -25,7 +25,7 @@ const steps = [
 const experience = [
   { when: 'Sep 2025 — Now', title: 'Software Engineer', org: 'Red Pear Communications', body: 'Building PearSuite, a customer support SaaS — agent and admin dashboards on real-time WebSocket data, Paystack subscriptions and multi-platform chat.' },
   { when: 'Aug 2025', title: 'Software Engineer (Internship)', org: 'MelAnu SkinCare', body: 'Built a full eCommerce platform from scratch — product listings, cart and checkout, responsive on every device.' },
-  { when: 'May 2025 — Now', title: 'Frontend Developer (Trainee)', org: 'MEST Africa', body: 'Intensive frontend programme with real-world team projects in React, TanStack and modern frontend architecture.' },
+  { when: 'May 2025 — Nov 2025', title: 'Frontend Developer (Trainee)', org: 'MEST Africa', body: 'Intensive frontend programme with real-world team projects in React, TanStack and modern frontend architecture.' },
   { when: 'Nov 2022 — Feb 2024', title: 'Junior Insurance Underwriter / Analyst', org: 'Activa International Insurance', body: 'Underwrote motor and travel policies, ran risk analysis and managed client portfolios.' },
 ]
 

@@ -30,6 +30,10 @@ import ddHome from '../assets/images/deardecemberhome.webp'
 import ddWall from '../assets/images/deardecemberwall.webp'
 import ddShare from '../assets/images/deardecembershare.webp'
 import ddMobile from '../assets/images/deardecembermobile.webp'
+import drcHome from '../assets/images/drchome.webp'
+import drcEvents from '../assets/images/drcevents.webp'
+import drcRecap from '../assets/images/drcrecap.webp'
+import drcMobile from '../assets/images/drcmobile.webp'
 
 export const projects = [
   {
@@ -110,6 +114,22 @@ export const projects = [
     story: [
       { label: 'Challenge', title: 'Bookings depended on third-party platforms.', body: 'Aklass Luxury Stay wanted its own website so guests could book the property directly.' },
       { label: 'Approach', title: 'Show the property, then make booking easy.', body: 'I designed the UI and built both ends: a gallery-led property page and a step-by-step direct-booking flow in React, plus a Node.js and Express API and data model for properties, availability and bookings, with an admin side for managing listings.' },
+    ],
+  },
+  {
+    slug: 'dansoman-run-club', name: 'Dansoman Run Club', client: 'Running community, Accra', cat: 'web', type: 'Community site', mono: 'Dr', tint: '#1A47C4',
+    desc: 'The home of a sports, fitness and lifestyle running community in Dansoman, Accra — runs, adventures, gallery and club kit.', stack: ['React', 'React Router'],
+    tagline: 'Breathe. Run. Connect. A home online for a Saturday-morning running community.',
+    role: 'UI/UX design, frontend & backend development', year: '2026',
+    shots: [
+      { label: 'Home', img: drcHome },
+      { label: 'Adventures & race days', img: drcEvents },
+      { label: 'Event recap', img: drcRecap },
+      { label: 'Mobile view', img: drcMobile, mobile: true },
+    ],
+    story: [
+      { label: 'Challenge', title: 'A growing club lived in a WhatsApp chat.', body: 'Dansoman Run Club meets every Saturday at 5AM at Cal Bank Dansoman Roundabout and takes trips out of the city, but new runners had nowhere to see what the club is about, when it runs or how to join. The site had to feel as bold and energetic as the club — and keep joining as easy as it already was.' },
+      { label: 'Approach', title: 'Bold, photo-led and one tap to join.', body: 'I designed and built the site end to end, frontend and backend, with a big, poster-style look in the club\'s black-and-blue kit colours. It covers the Saturday runs and pace groups, an events page with upcoming and past adventures and a recap for each trip, a photo and video gallery, and a club kit page where you flip each piece to see the back print. Joining is one tap into the WhatsApp run chat — no forms.' },
     ],
   },
   {

@@ -12,7 +12,7 @@ const footLink = { textDecoration: 'none' }
 
 export default function Work() {
   const [filter, setFilter] = useState('all')
-  const [view, setView] = useState('list')
+  const [view, setView] = useState('grid')
   const [sel, setSel] = useState(0)
 
   const list = filter === 'all' ? all : all.filter((p) => p.cat === filter)
