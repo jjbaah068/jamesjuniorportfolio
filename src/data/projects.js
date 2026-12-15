@@ -34,6 +34,14 @@ import drcHome from '../assets/images/drchome.webp'
 import drcEvents from '../assets/images/drcevents.webp'
 import drcRecap from '../assets/images/drcrecap.webp'
 import drcMobile from '../assets/images/drcmobile.webp'
+import owHome from '../assets/images/owurakuhome.webp'
+import owProjects from '../assets/images/owurakuprojects.webp'
+import owExperience from '../assets/images/owurakuexperience.webp'
+import owMobile from '../assets/images/owurakumobile.webp'
+import elHome from '../assets/images/emmanuellahome.webp'
+import elWork from '../assets/images/emmanuellawork.webp'
+import elProjects from '../assets/images/emmanuellaprojects.webp'
+import elMobile from '../assets/images/emmanuellamobile.webp'
 
 export const projects = [
   {
@@ -130,6 +138,38 @@ export const projects = [
     story: [
       { label: 'Challenge', title: 'A growing club lived in a WhatsApp chat.', body: 'Dansoman Run Club meets every Saturday at 5AM at Cal Bank Dansoman Roundabout and takes trips out of the city, but new runners had nowhere to see what the club is about, when it runs or how to join. The site had to feel as bold and energetic as the club — and keep joining as easy as it already was.' },
       { label: 'Approach', title: 'Bold, photo-led and one tap to join.', body: 'I designed and built the site end to end, frontend and backend, with a big, poster-style look in the club\'s black-and-blue kit colours. It covers the Saturday runs and pace groups, an events page with upcoming and past adventures and a recap for each trip, a photo and video gallery, and a club kit page where you flip each piece to see the back print. Joining is one tap into the WhatsApp run chat — no forms.' },
+    ],
+  },
+  {
+    slug: 'owuraku-arhin', name: 'Owuraku Arhin', client: 'Brand strategist, Accra', cat: 'web', type: 'Portfolio site', mono: 'Oa', tint: '#B8693A',
+    desc: 'A personal portfolio for a communications and brand strategist — story, experience, education and client work.', stack: ['React', 'Tailwind', 'React Router'],
+    tagline: 'Connecting people and brands through story and strategy.',
+    role: 'UI/UX design & frontend development', year: '2026',
+    shots: [
+      { label: 'Home', img: owHome },
+      { label: 'Projects & work', img: owProjects },
+      { label: 'Experience', img: owExperience },
+      { label: 'Mobile view', img: owMobile, mobile: true },
+    ],
+    story: [
+      { label: 'Challenge', title: 'A strategist with big-name clients needed a site that matched them.', body: 'Owuraku works across event planning, digital marketing and client relations, with engagements spanning fintech, energy, pensions, UN agencies and manufacturing. He needed one place that tells his story and presents that work with the polish his clients expect.' },
+      { label: 'Approach', title: 'Editorial, warm and easy to scan.', body: 'I designed and built a multi-page site in React and Tailwind with an editorial feel — serif headlines, a warm cream-and-terracotta palette and large portrait photography. Separate pages cover his story, education, professional journey and contact, and the projects page lists each client engagement with its sector, dates and the services he delivered.' },
+    ],
+  },
+  {
+    slug: 'emmanuella-aidoo', name: 'Emmanuella Aidoo', client: 'Administrative assistant & business analyst', cat: 'web', type: 'Portfolio site', mono: 'Ea', tint: '#D9649E',
+    desc: 'A personal portfolio for an administrative assistant and business analyst — work history, education, projects and a downloadable CV.', stack: ['HTML', 'Tailwind'],
+    tagline: 'A clean, simple home for a professional profile and CV.',
+    role: 'UI/UX design & frontend development', year: '2026',
+    shots: [
+      { label: 'Home', img: elHome },
+      { label: 'Work history & education', img: elWork },
+      { label: 'Projects', img: elProjects },
+      { label: 'Mobile view', img: elMobile, mobile: true },
+    ],
+    story: [
+      { label: 'Challenge', title: 'A CV alone did not show the whole picture.', body: 'Emmanuella supports senior management with documentation, reporting and stakeholder communication, and needed a professional online presence that recruiters could find — with her experience, education and real examples of her work, not just a PDF.' },
+      { label: 'Approach', title: 'Clear, light and quick to read.', body: 'I designed and built a lightweight three-page site — home, projects and about — with HTML and Tailwind. The home page leads with her introduction and a one-click CV download, then her work history and education; the projects page shows photo-led cards for her work, and every page reads well on a phone.' },
     ],
   },
   {
